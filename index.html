@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Goals &amp; Habits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Today</h1>
+      <p id="date"></p>
+      <progress id="progress" max="1" value="0" aria-label="Today's progress"></progress>
+      <p id="summary"></p>
+    </header>
+
+    <p id="error" role="alert" hidden></p>
+
+    <section>
+      <h2>Daily goals</h2>
+      <form id="goal-form">
+        <input id="goal-input" maxlength="100" required placeholder="e.g. Finish my portfolio page" aria-label="New goal">
+        <button>Add</button>
+      </form>
+      <ul id="goals"></ul>
+    </section>
+
+    <section>
+      <h2>Habits</h2>
+      <form id="habit-form">
+        <input id="habit-input" maxlength="100" required placeholder="e.g. Read for 10 minutes" aria-label="New habit">
+        <button>Add</button>
+      </form>
+      <ul id="habits"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
